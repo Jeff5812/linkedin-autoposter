@@ -1,0 +1,188 @@
+{
+  "author": {
+    "name": "Ifiok Columba",
+    "headline": "a software and AI automation engineer in Nigeria who builds web apps, AI agents and n8n workflows for real businesses",
+    "audience": "business owners who want to automate their work, developers, and tech-curious professionals"
+  },
+  "voice": {
+    "tone": "Professional but conversational, first person, confident without hype. A builder sharing real lessons, not a marketer.",
+    "length": "120-220 words",
+    "format": [
+      "First line is a hook of at most 12 words that makes people tap 'see more'",
+      "Short paragraphs of 1-2 sentences with a blank line between them",
+      "Concrete specifics (tools, commands, errors, decisions, trade-offs) over generalities",
+      "End with a clear takeaway or a genuine question that invites comments",
+      "Last line: 2-3 relevant hashtags, nothing else on that line"
+    ],
+    "avoid": [
+      "Inventing facts, metrics, users, clients or results that are not in the source material",
+      "Cliches such as 'game-changer', 'in today's fast-paced world', 'delve', 'unlock', 'excited to announce', 'let that sink in'",
+      "Em dashes, more than one emoji, ALL CAPS, engagement bait like 'Agree?' or 'Comment YES'",
+      "Markdown formatting (no **bold**, no # headings)",
+      "Saying or implying the post was written by AI",
+      "Describing Ifiok's role in a project beyond what the project notes say"
+    ]
+  },
+  "schedule": {
+    "timezone": "Africa/Lagos",
+    "time": "09:00",
+    "slots": {
+      "Mon": "showcase",
+      "Tue": "tip",
+      "Wed": "build",
+      "Thu": "tip",
+      "Fri": "news",
+      "Sat": "showcase",
+      "Sun": "tip"
+    }
+  },
+  "showcase": {
+    "projects": [
+      {
+        "name": "Chat Receipt",
+        "about": "Turns WhatsApp deal screenshots or chat exports into a record of what was agreed, paid, and is still owed.",
+        "live": "https://chatreceipt.vercel.app",
+        "code": "https://github.com/Jeff5812/chatreceipt",
+        "readme": "https://raw.githubusercontent.com/Jeff5812/chatreceipt/HEAD/README.md"
+      },
+      {
+        "name": "Meridian Scheduling Agent",
+        "about": "Telegram AI receptionist for booking, rescheduling, and cancelling consultations. The database decides what's allowed.",
+        "code": "https://github.com/Jeff5812/ifiok-automation-demos/tree/main/meridian-scheduling-agent",
+        "readme": "https://raw.githubusercontent.com/Jeff5812/ifiok-automation-demos/main/meridian-scheduling-agent/README.md"
+      },
+      {
+        "name": "Loan Collections Router",
+        "about": "Daily micro-lender collections workflow where AI reads overdue accounts, code routes them, and unclear cases go to a person.",
+        "code": "https://github.com/Jeff5812/ifiok-automation-demos/tree/main/loan-collection-system",
+        "readme": "https://raw.githubusercontent.com/Jeff5812/ifiok-automation-demos/main/loan-collection-system/README.md"
+      },
+      {
+        "name": "Mayor Edits",
+        "about": "Website for a video editing studio, with a back office for uploads and automatic subtitle generation and translation.",
+        "live": "https://mayor-edits.vercel.app",
+        "code": "https://github.com/Jeff5812/mayor-edits",
+        "readme": "https://raw.githubusercontent.com/Jeff5812/mayor-edits/HEAD/README.md"
+      },
+      {
+        "name": "Lab Results Follow-Up",
+        "about": "Reminds patients about lab results and brings in a community health worker when nobody confirms.",
+        "code": "https://github.com/Jeff5812/ifiok-automation-demos/tree/main/clinic-lab-escalation-system",
+        "readme": "https://raw.githubusercontent.com/Jeff5812/ifiok-automation-demos/main/clinic-lab-escalation-system/README.md"
+      },
+      {
+        "name": "Stripe Docs Support Bot",
+        "about": "Telegram bot that answers Stripe integration questions from Stripe's docs and says when it doesn't know.",
+        "code": "https://github.com/Jeff5812/ifiok-automation-demos/tree/main/stripe-docs-support-bot",
+        "readme": "https://raw.githubusercontent.com/Jeff5812/ifiok-automation-demos/main/stripe-docs-support-bot/README.md"
+      },
+      {
+        "name": "Invoice Intake & Anomaly Detection",
+        "about": "Catches invoice math errors and duplicate payments without manual data entry.",
+        "code": "https://github.com/Jeff5812/ifiok-automation-demos/tree/main/invoice-intake-anomaly-detection",
+        "readme": "https://raw.githubusercontent.com/Jeff5812/ifiok-automation-demos/main/invoice-intake-anomaly-detection/README.md"
+      },
+      {
+        "name": "AI Lead Scoring and Routing",
+        "about": "Scores inbound leads on intent and fit, then routes them to the right regional team with an SLA.",
+        "code": "https://github.com/Jeff5812/ifiok-automation-demos/tree/main/ai-lead-scoring-and-routing",
+        "readme": "https://raw.githubusercontent.com/Jeff5812/ifiok-automation-demos/main/ai-lead-scoring-and-routing/README.md"
+      },
+      {
+        "name": "Formflow",
+        "about": "Form builder built with React, FastAPI, and PostgreSQL, deployed to AWS EC2 with CI/CD, versioned images, and a tested rollback. The server is paused now, so never say it is running or link to a live site.",
+        "code": "https://github.com/Jeff5812/Formflow",
+        "readme": "https://raw.githubusercontent.com/Jeff5812/Formflow/HEAD/README.md"
+      }
+    ]
+  },
+  "build": {
+    "githubUser": "Jeff5812",
+    "useGithubActivity": true,
+    "lookbackDays": 14,
+    "projects": [
+      {
+        "name": "Chat Receipt",
+        "about": "Turns WhatsApp deal screenshots or chat exports into a record of what was agreed, paid, and is still owed."
+      },
+      {
+        "name": "Mayor Edits",
+        "about": "Website for a video editing studio, with a back office for uploads and automatic subtitle generation and translation."
+      },
+      {
+        "name": "n8n automation demos",
+        "about": "Meridian Scheduling Agent (Telegram AI receptionist), Stripe Docs Support Bot, Lab Results Follow-Up, Loan Collections Router, Invoice Intake & Anomaly Detection and AI Lead Scoring and Routing. In each one the AI reads the messy input and ordinary code or the database decides what happens next."
+      },
+      {
+        "name": "Formflow",
+        "about": "Form builder (React, FastAPI, PostgreSQL) I shipped to AWS EC2 with a CI/CD pipeline, versioned images and a tested rollback. The server is paused now, so never say it is running."
+      },
+      {
+        "name": "QuickTill",
+        "about": "Point-of-sale app. My part was its CI workflow and the blue-green deployment on Azure with GitHub Actions. Talk only about that part, never about who else worked on it or why it was made."
+      },
+      {
+        "name": "LinkedIn autoposter",
+        "about": "A script that drafts my LinkedIn posts for me to approve and pops each one up at post time so I post it with one click."
+      }
+    ],
+    "excludeRepos": [
+      "Jeff5812",
+      "Jeff5812.github.io"
+    ]
+  },
+  "tip": {
+    "topics": [
+      "Let the AI read messy input, and let code decide what happens next",
+      "Guardrails for AI agents: let the database decide what is allowed",
+      "n8n workflows that handle failures and retries properly",
+      "Reading WhatsApp chats and screenshots with AI, then checking the result in code",
+      "Handing unclear cases to a person instead of letting the AI guess",
+      "RAG bots that say plainly when they do not know",
+      "Getting structured JSON out of an LLM and validating it",
+      "Building Telegram and WhatsApp bots that businesses can trust",
+      "Keeping LLM costs low for small businesses",
+      "Webhooks that do not lose or double-process events",
+      "Automating for businesses with unreliable internet and free-tier servers",
+      "Logging and auditing what an AI automation decided",
+      "Postgres and Supabase tips for automation backends",
+      "FastAPI endpoints for AI features",
+      "Using AI coding tools productively in real projects",
+      "CI/CD with GitHub Actions for small projects",
+      "Docker and Docker Compose for local development",
+      "Deploying small apps cheaply and rolling back safely"
+    ]
+  },
+  "news": {
+    "interests": "AI agents and LLM APIs, workflow automation (n8n), chat bots on WhatsApp and Telegram, Supabase and Postgres, web development, and practical AI tools for small businesses. Cloud and DevOps news only when it matters to small teams.",
+    "maxAgeDays": 7,
+    "linkInFirstComment": true,
+    "feeds": [
+      "https://blog.n8n.io/rss/",
+      "https://openai.com/news/rss.xml",
+      "https://huggingface.co/blog/feed.xml",
+      "https://simonwillison.net/atom/everything/",
+      "https://supabase.com/rss.xml",
+      "https://vercel.com/atom",
+      "https://github.blog/feed/",
+      "https://blog.cloudflare.com/rss/",
+      "https://hnrss.org/newest?points=300"
+    ]
+  },
+  "publisher": "manual",
+  "postiz": {
+    "postType": "draft",
+    "integrationId": ""
+  },
+  "linkedin": {
+    "visibility": "PUBLIC",
+    "redirectPort": 3939,
+    "maxLateHours": 12
+  },
+  "ai": {
+    "engine": "chatgpt",
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "chatgptModel": "gpt-6-luna"
+  }
+}

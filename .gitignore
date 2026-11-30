@@ -1,0 +1,9 @@
+node_modules/
+.env
+state.json
+autoposter.log
+linkedin-token.json
+drafts/
+publish.lock
+setup.log
+task-output.log

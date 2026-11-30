@@ -1,0 +1,25 @@
+{
+  "name": "linkedin-autoposter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes a daily LinkedIn post in your voice, shows it at posting time, and drafts replies to comments",
+  "main": "autoposter.mjs",
+  "scripts": {
+    "setup": "node setup.mjs",
+    "check": "node autoposter.mjs --check",
+    "preview": "node autoposter.mjs --dry-run",
+    "run-week": "node autoposter.mjs",
+    "linkedin-login": "node autoposter.mjs --linkedin-login",
+    "publish": "node autoposter.mjs --publish",
+    "post-next": "node autoposter.mjs --post-next",
+    "reply": "node autoposter.mjs --reply",
+    "images": "node autoposter.mjs --images"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.14.0"
+  }
+}
